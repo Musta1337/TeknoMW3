@@ -105,10 +105,6 @@
 ## TeknoMW3 Links
 **[`^        BACK TO TOP        ^`](#table-of-contents)**
 - [Discord](https://discord.gg/7Wxn85M) - TeknoMW3 Discord. You are welcome to join the community, stay up to date with news or ask for support.
-  - Not used anymore:
-    - [TeknoGods - Website](https://teknogods.com/) - Official website of TeknoGods.
-    - [TeknoGods - Blog](https://teknogods.com/?page_id=1244) - Official blog of TeknoGods, where important announcements about the project will be placed (not only for TeknoMW3).
-    - [TeknoGods - Forum](https://forum.teknogods.com/viewforum.php?f=40) - Official forum of TeknoMW3, where you will find all the guides and more about the project (TeknoMW3 subforum).
 
 ## Important CoD: MW 3 Links
 **[`^        BACK TO TOP        ^`](#table-of-contents)**
