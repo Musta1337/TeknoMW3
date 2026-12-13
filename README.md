@@ -1,7 +1,7 @@
 # TeknoMW3 <a href="#"><img src="../../blob/master/Resources/Images/TeknoMW3-Logo.png" alt="TeknoMW3-Logo.png" title="TeknoMW3" align="right" width="64" height="64"/></a>
 ![Status](https://img.shields.io/badge/Status-Online-success?style=flat-square&logo=statuspage&logoColor=fff&labelColor=000) ![Plataform](https://img.shields.io/badge/Platform-Windows-orange?style=flat-square&logo=windows&logoColor=fff&labelColor=000) ![Mods](https://img.shields.io/badge/Mods-InfinityScript%20(C%23)-blue?style=flat-square&logo=atom&logoColor=fff&labelColor=000)
 - **TeknoMW3 is a mod for Call of Duty: Modern Warfare 3 (IW5) by TeknoGods**.
-  - TeknoGods is also known for it's project TeknoParrot.
+  - TeknoGods is also known for its project TeknoParrot.
 <br><br>
 - **TeknoMW3 offers:**
   - Dedicated Servers
@@ -11,9 +11,9 @@
   - LAN support
   - Easy to install
 <br><br>
-- [How to install and play TeknoMW3 Multiplayer](../../wiki/Client#note)<br><br>
-- [How to install TeknoMW3 Server (Windows)](../../wiki/Server#note)
-- [How to install TeknoMW3 Server (Linux Ubuntu)](../../wiki/Server-Ubuntu#note)
+- **[How to install and play TeknoMW3 Multiplayer](../../wiki/Client#note)**<br><br>
+- **[How to install TeknoMW3 Server (Windows)](../../wiki/Server#note)**
+- **[How to install TeknoMW3 Server (Linux Ubuntu)](../../wiki/Server-Ubuntu#note)**
 
 ## Notice
 - This repository doesn't contain any TeknoMW3 code, it just provides support and help.
@@ -69,38 +69,8 @@
   - [How can I select my Title from the Launcher?](../../wiki/Frequently-Asked-Questions#how-can-i-select-my-title-from-the-launcher)
   - [How can I select my Emblem from the Launcher?](../../wiki/Frequently-Asked-Questions#how-can-i-select-my-emblem-from-the-launcher)
   - [What do the options in teknogods.ini mean?](../../wiki/Frequently-Asked-Questions#what-do-the-options-in-teknogodsini-mean)
-- [Troubleshooting](../../wiki/Troubleshooting)
-  - [Client-Side](../../wiki/Troubleshooting#client-side)
-    - [When I start the game, I get an error saying that some .DLL file is missing on my computer / Couldn't load localization.txt / Couldn't load image xxx](../../wiki/Troubleshooting#when-i-start-the-game-i-get-an-error-saying-that-some-dll-file-is-missing-on-my-computer--couldnt-load-localizationtxt--couldnt-load-image-xxx)
-    - [When I start the game, I get an error message "The application could not start correctly" and/or the Launcher is freezed showing this message "Patching Con_Maxfps"](../../wiki/Troubleshooting#when-i-start-the-game-i-get-an-error-message-the-application-could-not-start-correctly-andor-the-launcher-is-freezed-showing-this-message-patching-con_maxfps)
-    - [The game starts, but all I get is a black screen.](../../wiki/Troubleshooting#the-game-starts-but-all-i-get-is-a-black-screen)
-    - [I can't find a game / I don't see the server list](../../wiki/Troubleshooting#i-cant-find-a-game--i-dont-see-the-server-list)
-    - [There isn't servers in the Server List!](../../wiki/Troubleshooting#there-isnt-servers-in-the-server-list)
-    - [I join and my friend is kicked from the server](../../wiki/Troubleshooting#i-join-and-my-friend-is-kicked-from-the-server)
-    - [I try to create a class, and all weapons are  black / grey](../../wiki/Troubleshooting#i-try-to-create-a-class-and-all-weapons-are--black--grey)
-    - [Matchmaking doesn't work](../../wiki/Troubleshooting#matchmaking-doesnt-work)
-    - [I'm kicked from the server by "Impure client detected. Invalid IWD files referenced! iw_xx.iwd"](../../wiki/Troubleshooting#im-kicked-from-the-server-by-impure-client-detected-invalid-iwd-files-referenced-iw_xxiwd)
-    - [I can't play Singleplayer (SP) / Special Operations (SO)](../../wiki/Troubleshooting#i-cant-play-singleplayer-sp--special-operations-so)
-    - [I get an error saying "Your data is corrupt or not downloaded correctly"](../../wiki/Troubleshooting#i-get-an-error-saying-your-data-is-corrupt-or-not-downloaded-correctly)
-    - [My mouse is laggy and jumps around sometimes](../../wiki/Troubleshooting#my-mouse-is-laggy-and-jumps-around-sometimes)
-    - [I get the "Disk Read Error" when I click on Server List](../../wiki/Troubleshooting#i-get-the-disk-read-error-when-i-click-on-server-list)
-    - [Error 1017: Invalid Connection (invalid prestige level)](../../wiki/Troubleshooting#error-1017-invalid-connection-invalid-prestige-level)
-  - [Server-Side](../../wiki/Troubleshooting#server-side)
-    - [My server stops working](../../wiki/Troubleshooting#my-server-stops-working)
-    - [My Server does not show in the Server List](../../wiki/Troubleshooting#my-server-does-not-show-in-the-server-list)
-    - [My server is crashed when I kick a player](../../wiki/Troubleshooting#my-server-is-crashed-when-i-kick-a-player)
-    - [When I start my server, it says "Discovering external IP address..." and then the address 127.0.0.1 is displayed.](../../wiki/Troubleshooting#when-i-start-my-server-it-says-discovering-external-ip-address-and-then-the-address-127001-is-displayed)
-    - [When I try to connect to my server, I get this message: Unable to connect to host](../../wiki/Troubleshooting#when-i-try-to-connect-to-my-server-i-get-this-message-unable-to-connect-to-host)
-    - [When someone dies on my server, it shuts down and all players are kicked with this message: Error getting persistent data. See console.](../../wiki/Troubleshooting#when-someone-dies-on-my-server-it-shuts-down-and-all-players-are-kicked-with-this-message-error-getting-persistent-data-see-console)
-    - [Some players are kicked when someone else joins to the game with this message: Server Disconnected](../../wiki/Troubleshooting#some-players-are-kicked-when-someone-else-joins-to-the-game-with-this-message-server-disconnected)
-    - [When I set the maps mp_moab (Gulch) / mp_boardwalk (Boardwalk), I get this error: animation xx not defined in anim tree yy](../../wiki/Troubleshooting#when-i-set-the-maps-mp_moab-gulch--mp_boardwalk-boardwalk-i-get-this-error-animation-xx-not-defined-in-anim-tree-yy)
-  - [Client and Server Side](../../wiki/Troubleshooting#client-and-server-side)
-    - [When I start the game, I get an error saying that "MSVCRT.dll" or "MSVCP120.dll" is missing on my computer.](../../wiki/Troubleshooting#when-i-start-the-game-i-get-an-error-saying-that-msvcrtdll-or-msvcp120dll-is-missing-on-my-computer)
-    - [I can't find Update 1.4.382](../../wiki/Troubleshooting#i-cant-find-update-14382)
 - [[B3] Big Brother Bot](../../wiki/Big-Brother-Bot-Setup)
-- [Downloading the Base Game / DLCs / Update 1.4.382 / Update 1.9.446](../../wiki/Base-Game---DLC)
-- [TeknoMW3 Links](#teknomw3-links)
-- [Important CoD: MW 3 Links](#important-cod-mw-3-links)
+- [Downloading the Base Game](../../wiki/Base-Game)
 
 ## TeknoMW3 Links
 **[`^        BACK TO TOP        ^`](#table-of-contents)**
